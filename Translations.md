@@ -35,6 +35,8 @@ Translation files reside in <https://github.com/online-inquiry-tool/oit/tree/nex
    - `fix(lang fi): change term "teesi" to "väite"`
    - `fix(lang fi): replace few terms with more understandable ones` (you can add a longer description below the summary for details if you want).
 
+   It's not the end of the world if you make a mistake with the summary field. Jari ([`@jarham`](https://github.com/jarham)) can help fixing it.
+
    After filling in the summary and the optional longer description you can set a new branch name for your change. Github's suggestion for the branch name is also perfectly fine (usually in format `username-patch-n`). If you want to change it to more descriptive one, please use [kebab case format](https://en.wikipedia.org/wiki/Letter_case#Kebab_case) (lower case words, spaces replaced with hyphens, for example `fix-en-page-title`).
 
    Finally click the _"Propose changes"_ button to commit your change ("save to Github").
