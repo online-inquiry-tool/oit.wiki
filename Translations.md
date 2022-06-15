@@ -57,8 +57,6 @@ Translation files reside in <https://github.com/online-inquiry-tool/oit/tree/nex
 
 5. Wait for automated build to complete. You should see a note saying "Some checks haven't completed yet". It means that the automated build process is still running. If everything goes well [`@SymcodeBot`](https://github.com/SymcodeBot) should post a comment to your pull request telling about a great success. Bot's comment will also contain a link which will open the app with your changes applied.
 
-   If all is good just wait for an admin or a maintainer to merge your pull request (currently only Jari / [`@jarham`](https://github.com/jarham) can do this). If something goes wrong you can leave a comment in your pull request that it needs fixing. In case of trouble you can mention [`@jarham`](https://github.com/jarham) is your comment and Jari should get a notification (for example: `@jarham: I need some help.`).
-
    _"Some checks haven't completed yet" note:_
 
    ![Screenshot_20220614_142511](https://user-images.githubusercontent.com/49225291/173758188-e4da1e01-4df5-4b24-a60a-4bfec6cfe4f4.png)
@@ -67,3 +65,4 @@ Translation files reside in <https://github.com/online-inquiry-tool/oit/tree/nex
 
    ![Screenshot_20220614_142645](https://user-images.githubusercontent.com/49225291/173760619-89e18ab2-9df7-44e5-8ea7-18d8388a0b37.png)
 
+6. If all is good just wait for an admin or a maintainer to merge your pull request (currently only Jari / [`@jarham`](https://github.com/jarham) can do this). If something goes wrong you can leave a comment in your pull request that it needs fixing. In case of trouble you can mention [`@jarham`](https://github.com/jarham) is your comment and Jari should get a notification (for example: `@jarham: I need some help.`).
