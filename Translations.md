@@ -22,7 +22,9 @@ Translation files reside in <https://github.com/online-inquiry-tool/oit/tree/nex
 
 3. After you're done editing the file you can commit your changes (think of it as "save to Github"). On the bottom of the editor page you'll find _"Propose changes"_ section. Write a short summary of your change into the first input field (commit summary). You can also add a longer description of your change into the second input field if you want.
 
-   **Please note that the summary field has to be formatted correctly.** The format is `change_type(scope): summary text`, where:
+   **Please note that the summary field has to be formatted correctly.**
+
+   The format of the summary field is `change_type(scope): summary text`, where:
 
    - `change_type` is either `fix` if you fix existing translations, or `feat` if you add a new language
    - `(scope)` tells what part of translations you changed. You can use `(lang)` if you changed multiple languages at once or, for example, `(lang en)` or `(lang fi)` if you changed either English or Finnish translations.
