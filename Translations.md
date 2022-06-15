@@ -1,4 +1,4 @@
-Translation files reside in <https://github.com/online-inquiry-tool/oit/tree/next/src/translations> and anyone with a [Github account](https://github.com/join) can suggest changes to them. If you're not familiar Github and Git instructions below show how to edit translations files directly in your browser.
+Translation files reside in <https://github.com/online-inquiry-tool/oit/tree/next/src/translations> and anyone with a [Github account](https://github.com/join) can suggest changes to them. If you're not familiar Github and Git instructions below show how to edit translations files directly in your browser. Instructions assume that you're a collaborator in [the oit repository](https://github.com/online-inquiry-tool/oit).
 
 1. Open [translations](https://github.com/online-inquiry-tool/oit/tree/next/src/translations) folder. There you can choose to add new file(s) by creating one from scratch or by uploading files from your computer. You can edit existing files by first clicking on the file you want to edit and then clicking on the pencil icon (edit file). (In this example we're editing the file `en.yaml`.)
  
