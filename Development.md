@@ -8,6 +8,14 @@ We use [Conventional Commits](https://www.conventionalcommits.org/) to support r
 
 All builds happen automatically when a branch is updated or a pull request is created or updated. Pull requests' builds are only seen on the pull request's own page. Release candidates and releases are listed on [the releases page](https://github.com/online-inquiry-tool/oit/releases).
 
+### Making releases
+
+Releases are built by merging [`next`][next] into [`main`][main]. You have to be an admin or a maintainer to make a release. Simplest way to do that is to open [`main`][main] branch when a release is needed. It should show a message saying "This branch is N commits behind next" where "N commits behind" is a link.
+
+![Screenshot_20220616_121448](https://user-images.githubusercontent.com/49225291/174037561-efb0a82c-791e-4a9b-9f1e-fceb6f742de7.png)
+
+Click on the "N commits behind" link and then click the "Create pull request" button. Merge the pull request, wait for the automated build to complete and you're done.
+
 ### Upscaling the development model
 
 In the case of current development model getting too restrictive the model can be changed. Firstly, if there's a lot of separate pull requests coming in and it feels like release candidate builds are spamming the release page, separate integration branches could be used to bundle changes before merging them to [`next`][next]. Additional maintenance burden of integration branches should be minimal. It's also possible to change automatic builds of [`next`][next] to be manually triggered. Secondly, if there's a wish for supporting old releases, release branches could be used. Supporting old releases adds a lot of maintenance burden as all fixes have to be back ported to supported old releases.
