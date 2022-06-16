@@ -10,7 +10,7 @@ All builds happen automatically when a branch is updated or a pull request is cr
 
 ### Upscaling the development model
 
-In the case of current development model getting too restrictive the model can be changed. Firstly, if there's a lot of separate pull requests coming in and it feels like release candidate builds are spamming the release page, separate integration branches could be used to bundle changes before merging them to [`next`][next]. Additional maintenance burden of integration branches should be minimal. Secondly, if there's a wish for supporting old releases, release branches could be used. Supporting old releases adds a lot of maintenance burden as all fixes have to be back ported to supported old releases.
+In the case of current development model getting too restrictive the model can be changed. Firstly, if there's a lot of separate pull requests coming in and it feels like release candidate builds are spamming the release page, separate integration branches could be used to bundle changes before merging them to [`next`][next]. Additional maintenance burden of integration branches should be minimal. It's also possible to change automatic builds of [`next`][next] to be manually triggered. Secondly, if there's a wish for supporting old releases, release branches could be used. Supporting old releases adds a lot of maintenance burden as all fixes have to be back ported to supported old releases.
 
 [main]: https://github.com/online-inquiry-tool/oit/tree/main
 [next]: https://github.com/online-inquiry-tool/oit/tree/next
